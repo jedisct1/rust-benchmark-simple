@@ -6,7 +6,6 @@ description = "A simple benchmarking library for measuring execution time and th
 readme = "README.md"
 keywords = ["benchmark", "benchmarking", "microbenchmark", "throughput", "wasm"]
 license = "MIT"
-homepage = "https://github.com/jedisct1/rust-benchmark-simple"
 repository = "https://github.com/jedisct1/rust-benchmark-simple"
 categories = ["no-std", "wasm"]
 edition = "2018"
